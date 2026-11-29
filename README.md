@@ -18,6 +18,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - DeepSeek - https://www.deepseek.com
 - Mistral Le Chat - https://chat.mistral.ai
 - Perplexity - https://www.perplexity.ai
+- Off Grid AI Desktop - https://getoffgridai.co
 
 ### Git Repos
 - GitHub - https://github.com
