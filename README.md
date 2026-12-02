@@ -139,6 +139,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - MailGun - https://www.mailgun.com , https://www.mailgun.com/google
 - SendGrid - https://sendgrid.com
 - MailChimp - https://mailchimp.com
+- Poptin - https://www.poptin.com/
 - Mandrill - https://www.mandrill.com/
 - AWS SES - https://aws.amazon.com/ses/
 - Sweego - https://www.sweego.io/
