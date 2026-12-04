@@ -92,6 +92,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### AI-based Online Development Platforms/IDEs
 - Base44 (AI based) - https://base44.com
 - Bolt.new (AI baseed) - https://bolt.new
+- Kliv (AI based) - https://kliv.dev
 - Lovable (AI based) - https://lovable.dev
 - Replit (AI based) - https://replit.com
 - v0 by Vercel (AI based) - https://v0.app
