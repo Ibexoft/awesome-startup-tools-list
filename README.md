@@ -400,6 +400,7 @@ Good for team projects
 - BulkPicTools - https://bulkpictools.com/
 - EnigmaEasel - https://enigmaeasel.com/
 - flow-chart.io (AI based) - https://flow-chart.io
+- Apps66 Exact-KB Image Compressor - https://apps66.com/compress-to-size
 
 ## Security and Privacy
 
