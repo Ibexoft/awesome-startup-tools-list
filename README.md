@@ -122,6 +122,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - CryptoMator - https://cryptomator.org/
 - WinScp - https://winscp.net
 - PuTTY - https://www.chiark.greenend.org.uk/~sgtatham/putty/
+- 500Toolbox - https://www.500toolbox.com
 
 ### Testing and Code Insights
 - Sauce Labs - https://saucelabs.com/
