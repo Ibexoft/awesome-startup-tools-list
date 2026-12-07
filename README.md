@@ -172,6 +172,8 @@ This is a curated list of tools for everything from productivity to hosting to d
 
 ## Business, Marketing, Sales, Finance
 
+- [LaunchFilter](https://launchfilter.com) - Audited 738-directory intelligence database and stateless MCP server to filter real dofollow startup directories and avoid hidden badge traps.
+
 ### Analytics
 - Google Analytics - https://analytics.google.com
 - New Relic https://newrelic.com/
