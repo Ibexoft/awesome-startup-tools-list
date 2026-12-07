@@ -385,6 +385,7 @@ Good for team projects
 - Logo Maker - https://logomaker.com
 
 ### Designing & Editing
+- Refto Explore (Free web & UI design inspiration gallery) - https://refto.one/explore
 - Gamma (AI based) -	https://gamma.app
 - Canva - https://www.canva.com
 - Snappa - https://snappa.com
