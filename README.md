@@ -155,6 +155,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### Notification (Push, SMS etc) Service for Developers
 - OneSignal - https://onesignal.com
 - Pusher - https://pusher.com
+- SMS8 - https://sms8.io
 - textbee - https://textbee.dev
 - Twilio - https://www.twilio.com
 
