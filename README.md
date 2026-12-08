@@ -291,6 +291,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Microsoft Excel - https://www.microsoft.com/en-us/microsoft-365/excel (part of MS Office - https://www.office.com)
 - Google Sheets - https://docs.google.com/spreadsheets/u/0/
 - Peony - https://www.peony.ink
+- specgit - https://specgit.com
 
 ### Video & Screen Recording
 - Atlassian Loom - https://www.loom.com
