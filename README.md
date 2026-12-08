@@ -151,6 +151,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Email Validation API - https://www.abstractapi.com/email-verification-validation-api
 - ZeroBounce - https://www.zerobounce.net
 - Stripo - https://stripo.email
+- Mail Tester - https://mail-tester.com
 
 ### Notification (Push, SMS etc) Service for Developers
 - OneSignal - https://onesignal.com
@@ -225,6 +226,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - AnswerThePublic - https://answerthepublic.com
 - Where Should I Launch? - https://mydentify.com/tools/startup-directory-finder
 - Optux AI - https://optux.ai
+- Clay - https://www.clay.com
 
 ### Automation
 - Zapier - https://zapier.com
