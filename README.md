@@ -297,6 +297,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - LICEcap - https://www.cockos.com/licecap
 
 ### Product Demos & Tutorials
+- PackDemo Step-by-Step Guide Maker - https://packdemo.com/tools/step-guide-maker/
 - supademo - https://supademo.com
 
 ### Storage
