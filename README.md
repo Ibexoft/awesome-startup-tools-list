@@ -219,6 +219,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Shortstack - https://www.shortstack.com
 - Post Planner - https://www.postplanner.com
 - Carousel Hero - https://carouselhero.com
+- Digital Scholar Facebook Ad Mockup Generator - https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html
 - Cello - https://cello.so
 - Social Proof Examples - https://socialproofexamples.com
 - Website Headlines - https://websiteheadlines.com
