@@ -220,6 +220,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Post Planner - https://www.postplanner.com
 - Carousel Hero - https://carouselhero.com
 - Cello - https://cello.so
+- Marquorum Commission Calculator - https://marquorum.com/commissions-and-payouts#commission-calculator-title
 - Social Proof Examples - https://socialproofexamples.com
 - Website Headlines - https://websiteheadlines.com
 - Vidclue - https://vidclue.com
