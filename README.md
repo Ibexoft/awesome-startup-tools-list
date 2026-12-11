@@ -403,6 +403,7 @@ Good for team projects
 - BulkPicTools - https://bulkpictools.com/
 - EnigmaEasel - https://enigmaeasel.com/
 - flow-chart.io (AI based) - https://flow-chart.io
+- Simple But How (Open-Licence Font Alternatives & Typography Tools) - https://www.simplebuthow.com/
 
 ## Security and Privacy
 
