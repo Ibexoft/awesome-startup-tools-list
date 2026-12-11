@@ -403,6 +403,8 @@ Good for team projects
 - BulkPicTools - https://bulkpictools.com/
 - EnigmaEasel - https://enigmaeasel.com/
 - flow-chart.io (AI based) - https://flow-chart.io
+- FrameSprite - https://www.framesprite.com/
+
 
 ## Security and Privacy
 
