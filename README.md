@@ -411,3 +411,5 @@ Good for team projects
 
 ### Virtual Private Networks (VPN)
 - Proton VPN - https://protonvpn.com
+
+- [LaunchFilter](https://launchfilter.com) - Audited startup directory database (845 sites, 363 verified no-badge) and stateless MCP server for AI coding agents.
