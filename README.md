@@ -206,6 +206,7 @@ This is a curated list of tools for everything from productivity to hosting to d
   - Marketing - https://www.hubspot.com/products/marketing
   - Sales - https://www.hubspot.com/products/sales
   - Website Grader - https://website.grader.com
+- Best IG Captions Instagram Hashtag Generator - https://bestigcaptions.com/instagram-hashtag-generator/
 - Buffer App - https://buffer.com
 - HootSuite - https://hootsuite.com
 - PinGroupie - https://pingroupie.com
