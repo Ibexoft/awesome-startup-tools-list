@@ -366,6 +366,7 @@ Good for team projects
 - Openshot - https://www.openshot.org
 - VEED - https://www.veed.io
 - Tavus (AI based) - https://www.tavus.io
+- VideoTranslator.org SRT Translator - https://videotranslator.org/tools/srt-translator
 
 ### Stock Photos/Illustrations/Icons
 - Unsplash - https://unsplash.com
