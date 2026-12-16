@@ -251,6 +251,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Tawk.to - https://www.tawk.to
 - WishKit - https://www.wishkit.io
 - UserJot - https://userjot.com
+- fone.me - https://www.fone.me
 
 ### Social Media
 - Facebook - https://facebook.com
