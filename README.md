@@ -186,6 +186,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### ERP / Business Management
 - Odoo - https://www.odoo.com
 - Bitrix24 - https://www.bitrix24.com
+- PackOpt (Free 3D cartonization, 2027 DIM-weight calculators, 100-order CSV audit & 100 free API/MCP solves/mo) - https://packopt.xyz
 
 ### Accounting & Finance
 - Wave Apps - https://www.waveapps.com
