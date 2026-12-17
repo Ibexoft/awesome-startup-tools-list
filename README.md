@@ -227,6 +227,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Where Should I Launch? - https://mydentify.com/tools/startup-directory-finder
 - Optux AI - https://optux.ai
 - Clay - https://www.clay.com
+- Marly Studio - https://marly.studio
 
 ### Automation
 - Zapier - https://zapier.com
