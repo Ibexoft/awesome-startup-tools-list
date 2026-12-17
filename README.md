@@ -182,6 +182,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Amplitude - https://amplitude.com/
 - Microsoft Clarity - https://clarity.microsoft.com
 - PostHog - https://posthog.com/
+- SearchBastion - https://searchbastion.com/en (Free beta SEO, GEO/AEO & click-quality analytics + 17+ free no-signup web tools)
 
 ### ERP / Business Management
 - Odoo - https://www.odoo.com
