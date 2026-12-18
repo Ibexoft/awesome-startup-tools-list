@@ -340,6 +340,7 @@ Good for team projects
 - Outlook Calendar - https://www.microsoft.com/en-us/microsoft-365/outlook/calendar-app
 - Proton Calendar - https://proton.me/calendar
 - Calendly - https://calendly.com
+- ZoneBridge (free time zone converter and meeting planner, no sign-up) - https://zonebridgetime.com
 
 ### Attendance & Time Tracking
 - Toggl - https://toggl.com
