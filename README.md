@@ -152,6 +152,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - ZeroBounce - https://www.zerobounce.net
 - Stripo - https://stripo.email
 - Mail Tester - https://mail-tester.com
+- BuyerNova Cold Email Deliverability Checker - https://buyernova.com/tools/cold-email-deliverability-checker
 
 ### Notification (Push, SMS etc) Service for Developers
 - OneSignal - https://onesignal.com
