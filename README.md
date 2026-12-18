@@ -251,6 +251,9 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Tawk.to - https://www.tawk.to
 - WishKit - https://www.wishkit.io
 - UserJot - https://userjot.com
+- Adds [FeedLog](https://feedlog.ai/) to the Chat & Support section. FeedLog is an open-source AI customer support tool for SaaS teams. It answers questions in an in-app widget, hands off unresolved chats to a shared inbox, and captures feature requests from support conversations.
+
+I work on the FeedLog team.
 
 ### Social Media
 - Facebook - https://facebook.com
