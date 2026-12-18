@@ -366,6 +366,7 @@ Good for team projects
 - Openshot - https://www.openshot.org
 - VEED - https://www.veed.io
 - Tavus (AI based) - https://www.tavus.io
+- VideoGrabby - https://videograbby.com
 
 ### Stock Photos/Illustrations/Icons
 - Unsplash - https://unsplash.com
