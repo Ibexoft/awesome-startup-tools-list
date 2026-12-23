@@ -227,6 +227,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Where Should I Launch? - https://mydentify.com/tools/startup-directory-finder
 - Optux AI - https://optux.ai
 - Clay - https://www.clay.com
+- traxy - https://traxy.ai (AI GTM engine for B2B teams with open-source MCP server and CLI: https://github.com/traxy-ai/traxy-plugin)
 
 ### Automation
 - Zapier - https://zapier.com
