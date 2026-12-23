@@ -182,6 +182,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Amplitude - https://amplitude.com/
 - Microsoft Clarity - https://clarity.microsoft.com
 - PostHog - https://posthog.com/
+- JieFengXP - https://www.jiefengxp.com/ (Amazon seller analytics, keyword research, 24H PPC ad tracking & hosted MCP server across 14 marketplaces — free to use upon login)
 
 ### ERP / Business Management
 - Odoo - https://www.odoo.com
