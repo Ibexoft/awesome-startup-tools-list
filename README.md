@@ -44,6 +44,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Amazon S3 - https://aws.amazon.com/s3/
 - Surge - https://surge.sh
 - Sevalla - https://sevalla.com/static-site-hosting/
+- GameHostChart - https://gamehostchart.com/
 
 ### Email Hosting
 - Lark Email - https://www.larksuite.com/en_us/product/email
