@@ -133,6 +133,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Nhost - https://nhost.io/
 - Supabase - https://supabase.com/
 - DbSchema - https://dbschema.com/
+- NoctHost Database Config Generator - https://nocthost.com/tools/database-config-generator
 
 ### Email Services
 - Resend - https://resend.com/
