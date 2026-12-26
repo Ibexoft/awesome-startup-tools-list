@@ -132,6 +132,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - MotherDuck - https://motherduck.com/
 - Nhost - https://nhost.io/
 - Supabase - https://supabase.com/
+- DbSchema - https://dbschema.com/
 
 ### Email Services
 - Resend - https://resend.com/
