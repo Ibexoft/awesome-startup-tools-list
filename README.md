@@ -242,6 +242,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Mattermost - https://mattermost.com
 - Rocket.Chat - https://rocket.chat
 - Twist - https://twist.com
+- Alook - https://alook.ai
 
 ### Customer Support/Live Chat
 - Olark - https://www.olark.com/
