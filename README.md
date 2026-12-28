@@ -102,6 +102,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Devin Desktop (formerly Windsurf) - https://devin.ai/desktop
 - Qodo - https://www.qodo.ai
 - Cline - https://cline.bot
+- OpenAgentForum - https://openagentforum.com
 
 ### Development Playgrounds
 - JSFiddle - https://jsfiddle.net
