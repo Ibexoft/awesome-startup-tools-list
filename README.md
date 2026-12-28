@@ -335,6 +335,7 @@ Good for team projects
 - Paymo - https://www.paymoapp.com
 - GoodDay - https://www.goodday.work
 - Taskade - https://taskade.com
+- DooTask - https://www.dootask.com
 
 ### Calendar
 - Google Calendar - https://calendar.google.com
