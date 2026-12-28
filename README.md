@@ -295,6 +295,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### Video & Screen Recording
 - Atlassian Loom - https://www.loom.com
 - LICEcap - https://www.cockos.com/licecap
+- YapCam - https://yapcam.cc/teleprompter (Free browser voice-following teleprompter and webcam recorder for demos, customer updates, and courses)
 
 ### Product Demos & Tutorials
 - supademo - https://supademo.com
