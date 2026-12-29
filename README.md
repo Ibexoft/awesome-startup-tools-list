@@ -191,6 +191,8 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### Accounting & Finance
 - Wave Apps - https://www.waveapps.com
 - Odoo Accounting - https://www.odoo.com/app/accounting
+- PayoutZero (Free 1-period offline Etsy/Shopify/Amazon/Stripe CSV to QuickBooks & Xero converter) - https://effe88.github.io/payoutzero/
+- CAMTrueUp (Free offline commercial lease NNN/CAM reconciliation & tenant overcharge auditor) - https://effe88.github.io/camtrueup/
 
 ### CRM
 - HubSpot CRM - https://www.hubspot.com/products/crm
