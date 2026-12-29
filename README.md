@@ -190,6 +190,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 
 ### Accounting & Finance
 - Wave Apps - https://www.waveapps.com
+- SellerProfitForge - https://sellerprofitforge.com
 - Odoo Accounting - https://www.odoo.com/app/accounting
 
 ### CRM
@@ -367,6 +368,7 @@ Good for team projects
 - Animoto - https://animoto.com
 - Openshot - https://www.openshot.org
 - VEED - https://www.veed.io
+- MP4toSRT - https://mp4tosrt.com
 - Tavus (AI based) - https://www.tavus.io
 
 ### Stock Photos/Illustrations/Icons
@@ -383,6 +385,7 @@ Good for team projects
 - Shopify Logo Maker - https://www.shopify.com/tools/logo-maker
 - Looka - https://looka.com
 - Cool Text - https://cooltext.com
+- NickMint - https://nickmint.com
 - Free Logo Services - https://freelogoservices.com
 - Graphic Springs - https://graphicsprings.com
 - Design Mantic - https://designmantic.com
@@ -391,7 +394,9 @@ Good for team projects
 
 ### Designing & Editing
 - Gamma (AI based) -	https://gamma.app
+- PNGtoPPT - https://pngtoppt.com
 - Canva - https://www.canva.com
+- CrochetGridLab - https://crochetgridlab.com
 - Snappa - https://snappa.com
 - Photoshop - https://www.adobe.com/products/photoshop.html
 - Photoshop Express - https://www.photoshop.com/tools
@@ -403,6 +408,7 @@ Good for team projects
 - Image Compression and Optimization API - https://www.abstractapi.com/image-processing-optimization-api
 - Figma - https://www.figma.com/
 - BulkPicTools - https://bulkpictools.com/
+- ImageGauge - https://imagegauge.com
 - EnigmaEasel - https://enigmaeasel.com/
 - flow-chart.io (AI based) - https://flow-chart.io
 
