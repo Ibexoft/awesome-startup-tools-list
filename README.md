@@ -203,6 +203,8 @@ This is a curated list of tools for everything from productivity to hosting to d
 - EventSync - https://eventsync.io
 
 ### Sales & Marketing
+
+- [RankInPublic](https://rankinpublic.xyz/agents) - DR 55 startup & SaaS launch directory with weekly tournaments, free submissions, keyless Agent API (`POST /api/agent/submit`), and remote MCP server (`/api/mcp`).
 - HubSpot - https://www.hubspot.com
   - Marketing - https://www.hubspot.com/products/marketing
   - Sales - https://www.hubspot.com/products/sales
