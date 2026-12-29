@@ -40,6 +40,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - GitHub pages - https://pages.github.com
 - Google FireBase - https://firebase.google.com/products/hosting
 - Netlify - https://www.netlify.com
+- Quevvy Publish - https://quevvy.com/publish
 - Vercel - https://vercel.com
 - Amazon S3 - https://aws.amazon.com/s3/
 - Surge - https://surge.sh
@@ -52,6 +53,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Cloudflare - https://www.cloudflare.com/
 - ClouDNS - https://cloudns.net/
 - Let's Encrypt - https://letsencrypt.org/
+- Quevvy Free Domains - https://quevvy.com/free-domains
 
 ### Maps & Geolocation
 - MapAtlas - https://mapatlas.eu
@@ -132,6 +134,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - MotherDuck - https://motherduck.com/
 - Nhost - https://nhost.io/
 - Supabase - https://supabase.com/
+- Quevvy Auth - https://quevvy.com/auth-service
 - DbSchema - https://dbschema.com/
 
 ### Email Services
@@ -405,6 +408,7 @@ Good for team projects
 - BulkPicTools - https://bulkpictools.com/
 - EnigmaEasel - https://enigmaeasel.com/
 - flow-chart.io (AI based) - https://flow-chart.io
+- Quevvy Canvas - https://quevvy.com/canvas
 
 ## Security and Privacy
 
