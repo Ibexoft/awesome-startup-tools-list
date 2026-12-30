@@ -186,6 +186,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 
 ### ERP / Business Management
 - Odoo - https://www.odoo.com
+- EU Packaging EPR Toolkit (Open-source MIT CLI & EU 97/129/EC / LUCID / PPWR JSON datasets) - https://github.com/ww1049282751/eu-packaging-epr-toolkit
 - Bitrix24 - https://www.bitrix24.com
 
 ### Accounting & Finance
