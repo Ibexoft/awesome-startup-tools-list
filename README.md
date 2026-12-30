@@ -124,6 +124,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - PuTTY - https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
 ### Testing and Code Insights
+- ACRDraft (Free local WCAG 2.1 AA scanner & 50-criterion ACR workbench) - https://acrdraft.crisplo.com/
 - Sauce Labs - https://saucelabs.com/
 - Code Climate - https://codeclimate.com
 
