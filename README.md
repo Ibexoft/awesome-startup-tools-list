@@ -133,6 +133,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Nhost - https://nhost.io/
 - Supabase - https://supabase.com/
 - DbSchema - https://dbschema.com/
+- shopify-csv-preflight - https://github.com/ww1049282751/shopify-csv-preflight
 
 ### Email Services
 - Resend - https://resend.com/
