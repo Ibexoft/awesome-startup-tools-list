@@ -405,6 +405,7 @@ Good for team projects
 - BulkPicTools - https://bulkpictools.com/
 - EnigmaEasel - https://enigmaeasel.com/
 - flow-chart.io (AI based) - https://flow-chart.io
+- APEXER Free E-Commerce Image & Video Preflight Tools (7 zero-login client-side utilities) - https://apexerai.com/en/free-tools
 
 ## Security and Privacy
 
