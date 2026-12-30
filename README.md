@@ -191,6 +191,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### Accounting & Finance
 - Wave Apps - https://www.waveapps.com
 - Odoo Accounting - https://www.odoo.com/app/accounting
+- Crisplo US Tariff Auditor (Free browser-local DHL/FedEx/UPS duty & brokerage fee auditor) - https://crisplo.com/free-us-tariff-audit
 
 ### CRM
 - HubSpot CRM - https://www.hubspot.com/products/crm
