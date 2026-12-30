@@ -187,6 +187,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 ### ERP / Business Management
 - Odoo - https://www.odoo.com
 - Bitrix24 - https://www.bitrix24.com
+- logiciel-gestion-de-stock.fr - https://logiciel-gestion-de-stock.fr
 
 ### Accounting & Finance
 - Wave Apps - https://www.waveapps.com
