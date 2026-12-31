@@ -183,6 +183,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - Amplitude - https://amplitude.com/
 - Microsoft Clarity - https://clarity.microsoft.com
 - PostHog - https://posthog.com/
+- SCOUT - https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_ibexoft
 
 ### ERP / Business Management
 - Odoo - https://www.odoo.com
