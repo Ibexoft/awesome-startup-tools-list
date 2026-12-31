@@ -235,6 +235,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 - IFTTT - https://ifttt.com
 - n8n - https://n8n.io
 - MindPal - https://mindpal.space
+- aiFetchly - https://www.aifetchly.com
 
 ### Team Chat & Communication
 - Slack - https://slack.com
