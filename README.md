@@ -6,7 +6,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 > **Featured listings:** put your product in front of founders and builders using this list. Limited to 5 at any time, labelled Sponsored, and kept separate from the curated list. [Get featured](SPONSORS.md)
 
 ## Tech
-- [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
+- Feedvote - https://feedvote.app
 
 ### Artificial Intelligence (AI) Chat
 - Claude - https://claude.ai
