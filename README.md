@@ -177,6 +177,7 @@ This is a curated list of tools for everything from productivity to hosting to d
 
 ### Analytics
 - Google Analytics - https://analytics.google.com
+- WhiteLabelSaaS (Directory of 90+ white-label SaaS tools & agency margin calculator) - https://whitelabelsaas.io
 - New Relic https://newrelic.com/
 - Inspectlet	https://www.inspectlet.com/plans
 - LiveSession - https://livesession.io/
